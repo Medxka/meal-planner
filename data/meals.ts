@@ -1,0 +1,297 @@
+// data/meals.ts
+import type { Meal } from './types'
+
+export const meals: Meal[] = [
+  // ── MATINS ───────────────────────────────────────────────────────
+
+  {
+    id: 'tartines-beurre-confiture',
+    name: 'Tartines beurre & confiture',
+    duration: 5,
+    appliance: 'rien',
+    ingredients: [
+      { ingredientId: 'pain-de-mie', amount: '2 tranches' },
+      { ingredientId: 'beurre', amount: '1 noix' },
+      { ingredientId: 'confiture', amount: '2 cuillères à café' },
+      { ingredientId: 'jus-orange', amount: '1 verre' },
+    ],
+    steps: [
+      { text: 'Sors le beurre et la confiture du frigo. Pose-les sur le plan de travail.' },
+      { text: 'Prends 2 tranches de pain de mie. Pose-les à plat sur une assiette.' },
+      { text: 'Avec un couteau, étale une fine couche de beurre sur chaque tranche. Va jusqu\'aux bords.' },
+      { text: 'Avec le même couteau (ou une petite cuillère), étale 1 cuillère à café de confiture sur chaque tranche, par-dessus le beurre.' },
+      { text: 'Verse un verre de jus d\'orange. C\'est prêt.' },
+    ],
+  },
+
+  {
+    id: 'yaourt-granola',
+    name: 'Yaourt, granola & fruits rouges',
+    duration: 3,
+    appliance: 'rien',
+    ingredients: [
+      { ingredientId: 'yaourt', amount: '1 pot' },
+      { ingredientId: 'granola', amount: '4 cuillères à soupe' },
+      { ingredientId: 'fruits-rouges', amount: '1 poignée' },
+    ],
+    steps: [
+      { text: 'Sors un pot de yaourt du frigo.' },
+      { text: 'Verse le yaourt dans un bol.' },
+      { text: 'Ajoute 4 cuillères à soupe de granola par-dessus.' },
+      { text: 'Ajoute une poignée de fruits rouges surgelés. Ils décongèlent en 5 minutes à température ambiante, c\'est parfait.' },
+      { text: 'Mange tout de suite, avant que le granola ramollisse.' },
+    ],
+  },
+
+  {
+    id: 'pain-beurre-cacahuete',
+    name: 'Pain & beurre de cacahuète',
+    duration: 3,
+    appliance: 'rien',
+    ingredients: [
+      { ingredientId: 'pain-de-mie', amount: '2 tranches' },
+      { ingredientId: 'beurre-cacahuete', amount: '2 cuillères à soupe' },
+      { ingredientId: 'lait', amount: '1 grand verre' },
+    ],
+    steps: [
+      { text: 'Sors le beurre de cacahuète du placard.' },
+      { text: 'Prends 2 tranches de pain de mie. Pose-les sur une assiette.' },
+      { text: 'Avec une cuillère à soupe, prends une bonne cuillerée de beurre de cacahuète. Étale-la sur une tranche. Fais pareil pour la deuxième tranche.' },
+      { text: 'Verse un grand verre de lait. C\'est prêt.' },
+    ],
+  },
+
+  {
+    id: 'overnight-oats',
+    name: 'Overnight oats (préparer la veille)',
+    duration: 5,
+    appliance: 'rien',
+    ingredients: [
+      { ingredientId: 'flocons-avoine', amount: '6 cuillères à soupe (~60g)' },
+      { ingredientId: 'lait', amount: '150ml (¾ verre)' },
+      { ingredientId: 'miel', amount: '1 cuillère à café' },
+      { ingredientId: 'fruits-rouges', amount: '1 poignée (optionnel)' },
+    ],
+    steps: [
+      { text: '⚠️ À préparer la veille au soir — ça prend 5 minutes.' },
+      { text: 'Prends un pot ou un bol avec couvercle (un pot de yaourt vide ça marche).' },
+      { text: 'Verse 6 cuillères à soupe de flocons d\'avoine dans le pot.' },
+      { text: 'Verse 150ml de lait par-dessus (environ ¾ de verre).' },
+      { text: 'Ajoute 1 cuillère à café de miel. Mélange avec une cuillère.' },
+      { text: 'Ferme le pot avec le couvercle. Mets-le au frigo. Laisse toute la nuit.' },
+      { text: 'Le lendemain matin : sors le pot du frigo. Tu peux manger directement dedans, sans même chauffer. Ajoute quelques fruits rouges si tu veux.' },
+    ],
+  },
+
+  // ── SOIRS ────────────────────────────────────────────────────────
+
+  {
+    id: 'poulet-riz',
+    name: 'Cuisses de poulet air fryer & riz',
+    duration: 30,
+    appliance: 'air-fryer',
+    ingredients: [
+      { ingredientId: 'cuisses-poulet', amount: '2 cuisses' },
+      { ingredientId: 'riz', amount: '1 tasse (~80g)' },
+      { ingredientId: 'huile', amount: '1 cuillère à soupe' },
+      { ingredientId: 'sel', amount: '2 pincées' },
+      { ingredientId: 'poivre', amount: '1 pincée' },
+    ],
+    steps: [
+      { text: 'Préchauffe l\'air fryer à 200°C. Appuie sur le bouton marche, règle sur 200°C. Attends 3 minutes.' },
+      { text: 'Sors 2 cuisses de poulet du frigo. Pose-les sur la planche à découper.' },
+      { text: 'Verse 1 cuillère à soupe d\'huile dans un bol. Ajoute 1 pincée de sel et 1 pincée de poivre. Mélange avec une cuillère.' },
+      { text: 'Avec les mains ou une cuillère, étale le mélange huile+sel+poivre sur chaque cuisse des deux côtés.' },
+      { text: 'Place les cuisses dans le panier de l\'air fryer. Ne les superpose pas, pose-les à plat.' },
+      { text: 'Lance la cuisson : 25 minutes à 200°C.' },
+      { text: 'Pendant ce temps, mesure 1 tasse de riz avec un verre. Verse-le dans une casserole.' },
+      { text: 'Remplis le même verre 2 fois avec de l\'eau. Verse ces 2 verres d\'eau dans la casserole. Ajoute 1 pincée de sel.' },
+      { text: 'Pose la casserole sur feu moyen-fort. Attends que ça bouille (tu verras des grosses bulles à la surface).' },
+      { text: 'Quand ça bout, baisse le feu au minimum. Mets un couvercle dessus. Attends 12 minutes sans soulever le couvercle.' },
+      { text: 'Au bout des 25 minutes de l\'air fryer, sors les cuisses avec des pinces ou une spatule. Coupe légèrement : la chair doit être blanche partout, pas rose.' },
+      { text: 'Sers les cuisses dans une assiette avec le riz à côté.' },
+    ],
+  },
+
+  {
+    id: 'rigatoni-creme-lardons',
+    name: 'Rigatoni crème & lardons',
+    duration: 20,
+    appliance: 'poele',
+    ingredients: [
+      { ingredientId: 'rigatoni', amount: '100g' },
+      { ingredientId: 'lardons', amount: '100g (~½ paquet)' },
+      { ingredientId: 'creme-fraiche', amount: '10cl (~½ pot)' },
+      { ingredientId: 'fromage-rape', amount: '2 cuillères à soupe' },
+      { ingredientId: 'sel', amount: '1 cuillère à café' },
+      { ingredientId: 'poivre', amount: '1 pincée' },
+    ],
+    steps: [
+      { text: 'Remplis une grande casserole d\'eau. Pose-la sur feu fort. Ajoute 1 cuillère à café de sel.' },
+      { text: 'Attends que l\'eau bouille. Tu verras de grosses bulles à la surface. Ça prend 5 à 7 minutes.' },
+      { text: 'Verse les rigatoni dans l\'eau bouillante. Remue avec une spatule tout de suite pour qu\'ils ne collent pas entre eux.' },
+      { text: 'Regarde le temps indiqué sur le paquet (souvent 11 à 13 minutes). Lance un minuteur. Remue de temps en temps.' },
+      { text: 'Pendant que les pâtes cuisent, pose une poêle sur feu moyen. Verse les lardons dedans (sans huile, ils ont déjà du gras).' },
+      { text: 'Laisse cuire les lardons 3 à 4 minutes en remuant de temps en temps, jusqu\'à ce qu\'ils soient dorés.' },
+      { text: 'Baisse le feu sous la poêle au minimum. Verse la crème fraîche sur les lardons. Mélange doucement.' },
+      { text: 'Laisse chauffer 2 minutes à feu doux. Ne fais pas bouillir, juste réchauffer.' },
+      { text: 'Avant d\'égoutter les pâtes, prends une tasse et remplis-la avec l\'eau de cuisson. Réserve cette eau (elle sert à ajuster la sauce).' },
+      { text: 'Égoutte les pâtes dans une passoire au-dessus de l\'évier.' },
+      { text: 'Verse les pâtes dans la poêle avec la sauce. Mélange bien. Si la sauce est trop épaisse, ajoute un peu d\'eau de cuisson cuillère par cuillère.' },
+      { text: 'Ajoute 2 cuillères à soupe de fromage râpé. Mélange. Sers immédiatement dans une assiette creuse.' },
+    ],
+  },
+
+  {
+    id: 'fish-chips',
+    name: 'Fish & chips air fryer',
+    duration: 30,
+    appliance: 'air-fryer',
+    ingredients: [
+      { ingredientId: 'cabillaud', amount: '2 filets' },
+      { ingredientId: 'pommes-de-terre', amount: '2 pommes de terre moyennes' },
+      { ingredientId: 'farine', amount: '4 cuillères à soupe' },
+      { ingredientId: 'oeufs', amount: '1 œuf' },
+      { ingredientId: 'chapelure', amount: '4 cuillères à soupe' },
+      { ingredientId: 'huile', amount: '1 cuillère à soupe' },
+      { ingredientId: 'sel', amount: '2 pincées' },
+      { ingredientId: 'ketchup', amount: 'selon goût' },
+    ],
+    steps: [
+      { text: 'Préchauffe l\'air fryer à 200°C pendant 3 minutes.' },
+      { text: 'Épluche 2 pommes de terre avec un économe. Rince-les sous l\'eau froide.' },
+      { text: 'Coupe chaque pomme de terre en bâtonnets épais (environ 1cm d\'épaisseur). Essaie de faire des tailles similaires pour qu\'elles cuisent en même temps.' },
+      { text: 'Mets les bâtonnets dans un bol. Verse 1 cuillère à soupe d\'huile et 1 pincée de sel. Mélange avec les mains pour bien enrober.' },
+      { text: 'Place les frites dans le panier de l\'air fryer. Lance 15 minutes à 200°C.' },
+      { text: 'Pendant que les frites cuisent, prépare 3 assiettes creuses : verse de la farine dans la première, casse 1 œuf dans la deuxième et bats-le à la fourchette, mets de la chapelure dans la troisième.' },
+      { text: 'Sors un filet de cabillaud. Passe-le dans la farine des deux côtés. Secoue doucement l\'excédent.' },
+      { text: 'Passe ce même filet dans l\'œuf battu des deux côtés. Laisse l\'excédent goutter.' },
+      { text: 'Passe-le enfin dans la chapelure des deux côtés. Appuie légèrement avec les doigts pour que ça colle bien.' },
+      { text: 'Répète les étapes 7, 8 et 9 pour le second filet.' },
+      { text: 'Quand les 15 minutes sont écoulées, ouvre l\'air fryer. Place les filets panés par-dessus les frites (ou à côté si tu as de la place). Lance encore 12 minutes à 200°C.' },
+      { text: 'Sors tout et sers avec du ketchup.' },
+    ],
+  },
+
+  {
+    id: 'nuggets-frites',
+    name: 'Nuggets maison & frites air fryer',
+    duration: 30,
+    appliance: 'air-fryer',
+    ingredients: [
+      { ingredientId: 'blanc-poulet', amount: '1 filet (~150g)' },
+      { ingredientId: 'pommes-de-terre', amount: '2 pommes de terre moyennes' },
+      { ingredientId: 'farine', amount: '4 cuillères à soupe' },
+      { ingredientId: 'oeufs', amount: '1 œuf' },
+      { ingredientId: 'chapelure', amount: '5 cuillères à soupe' },
+      { ingredientId: 'huile', amount: '1 cuillère à soupe' },
+      { ingredientId: 'sel', amount: '2 pincées' },
+      { ingredientId: 'ketchup', amount: 'selon goût' },
+    ],
+    steps: [
+      { text: 'Préchauffe l\'air fryer à 200°C pendant 3 minutes.' },
+      { text: 'Épluche 2 pommes de terre. Coupe-les en bâtonnets épais (~1cm). Mets dans un bol avec 1 cuillère d\'huile et 1 pincée de sel. Mélange.' },
+      { text: 'Sors le blanc de poulet du frigo. Pose-le sur la planche à découper.' },
+      { text: 'Coupe le poulet en morceaux de la taille d\'une bouchée (environ 3cm de côté). Essaie de faire des morceaux similaires.' },
+      { text: 'Prépare 3 assiettes creuses : farine dans la première, 1 œuf battu dans la deuxième, chapelure dans la troisième.' },
+      { text: 'Prends chaque morceau de poulet un par un : passe-le dans la farine, puis l\'œuf, puis la chapelure. Fais tous les morceaux.' },
+      { text: 'Place les frites dans le panier de l\'air fryer. Lance 12 minutes à 200°C.' },
+      { text: 'Quand les 12 minutes sont écoulées, ajoute les nuggets dans le panier par-dessus les frites. Lance encore 12 minutes à 200°C.' },
+      { text: 'À mi-cuisson (6 minutes), ouvre et retourne les nuggets et les frites avec des pinces ou une spatule pour qu\'ils dorent de tous les côtés.' },
+      { text: 'Sors tout et sers avec du ketchup.' },
+    ],
+  },
+
+  {
+    id: 'wrap-poulet',
+    name: 'Wrap poulet grillé & salade',
+    duration: 20,
+    appliance: 'air-fryer',
+    ingredients: [
+      { ingredientId: 'blanc-poulet', amount: '1 filet (~150g)' },
+      { ingredientId: 'tortillas', amount: '1 tortilla' },
+      { ingredientId: 'salade', amount: '1 poignée' },
+      { ingredientId: 'huile', amount: '1 cuillère à soupe' },
+      { ingredientId: 'sel', amount: '1 pincée' },
+      { ingredientId: 'poivre', amount: '1 pincée' },
+      { ingredientId: 'ketchup', amount: 'selon goût' },
+    ],
+    steps: [
+      { text: 'Préchauffe l\'air fryer à 190°C pendant 3 minutes.' },
+      { text: 'Sors le blanc de poulet du frigo. Pose-le sur la planche à découper.' },
+      { text: 'Coupe le poulet en fines lamelles d\'environ 1cm d\'épaisseur.' },
+      { text: 'Mets les lamelles dans un bol. Ajoute 1 cuillère à soupe d\'huile, 1 pincée de sel, 1 pincée de poivre. Mélange.' },
+      { text: 'Place les lamelles de poulet dans le panier de l\'air fryer à plat. Lance 12 minutes à 190°C.' },
+      { text: 'Ouvre le sachet de salade. Pose une poignée dans une assiette.' },
+      { text: 'Chauffe 1 tortilla 20 secondes au micro-ondes (ou 30 secondes dans une poêle chaude, sans huile, de chaque côté).' },
+      { text: 'Pose la tortilla à plat sur l\'assiette. Place la salade au centre.' },
+      { text: 'Quand le poulet est cuit, pose-le sur la salade.' },
+      { text: 'Ajoute de la sauce selon ton goût (ketchup, mayo, sriracha...).' },
+      { text: 'Replie les bords gauche et droit de la tortilla vers le centre. Puis roule-la vers toi en serrant bien. Mange immédiatement.' },
+    ],
+  },
+
+  {
+    id: 'riz-saute-asiatique',
+    name: 'Riz sauté asiatique',
+    duration: 25,
+    appliance: 'poele',
+    ingredients: [
+      { ingredientId: 'riz', amount: '1 tasse (~80g)' },
+      { ingredientId: 'oeufs', amount: '2 œufs' },
+      { ingredientId: 'carottes', amount: '1 carotte' },
+      { ingredientId: 'petits-pois', amount: '1 poignée (~80g)' },
+      { ingredientId: 'sauce-soja', amount: '2 cuillères à soupe' },
+      { ingredientId: 'huile', amount: '1 cuillère à soupe' },
+      { ingredientId: 'sel', amount: '1 pincée' },
+    ],
+    steps: [
+      { text: 'Cuis le riz en premier : 1 tasse de riz + 2 tasses d\'eau + 1 pincée de sel dans une casserole. Feu fort jusqu\'à ébullition, puis feu très doux, couvercle dessus, 12 minutes.' },
+      { text: 'Épluche 1 carotte avec un économe. Rince-la.' },
+      { text: 'Coupe la carotte en petits dés d\'environ 1cm. Essaie de faire des morceaux de taille similaire.' },
+      { text: 'Pose une grande poêle (ou un wok si tu en as un) sur feu fort. Verse 1 cuillère à soupe d\'huile.' },
+      { text: 'Attends que l\'huile soit chaude — elle commence à fumer légèrement. Ça prend 1 à 2 minutes.' },
+      { text: 'Verse les dés de carotte dans la poêle. Fais sauter 3 minutes en remuant avec une spatule.' },
+      { text: 'Ajoute les petits pois surgelés directement (pas besoin de décongeler). Remue 2 minutes.' },
+      { text: 'Pousse tous les légumes sur un côté de la poêle. Dans la partie vide, casse 2 œufs. Brise les jaunes et remue rapidement avec la spatule comme des œufs brouillés.' },
+      { text: 'Quand les œufs ne sont plus liquides, mélange tout ensemble : légumes + œufs.' },
+      { text: 'Ajoute le riz cuit dans la poêle. Remue vigoureusement pour tout mélanger. Fais sauter 2 minutes.' },
+      { text: 'Verse 2 cuillères à soupe de sauce soja. Mélange bien.' },
+      { text: 'Goûte. Ajoute encore un peu de sauce soja si tu veux plus de goût. Sers dans une assiette.' },
+    ],
+  },
+
+  {
+    id: 'omelette-toast',
+    name: 'Omelette garnie & toast',
+    duration: 15,
+    appliance: 'poele',
+    ingredients: [
+      { ingredientId: 'oeufs', amount: '3 œufs' },
+      { ingredientId: 'fromage-rape', amount: '2 cuillères à soupe' },
+      { ingredientId: 'beurre', amount: '1 petite noix' },
+      { ingredientId: 'pain-de-mie', amount: '2 tranches' },
+      { ingredientId: 'sel', amount: '1 pincée' },
+      { ingredientId: 'poivre', amount: '1 pincée' },
+    ],
+    steps: [
+      { text: 'Sors les œufs, le fromage râpé et le beurre du frigo.' },
+      { text: 'Casse 3 œufs dans un bol. Bats-les à la fourchette jusqu\'à ce que le mélange soit homogène et légèrement mousseux. Ça prend environ 30 secondes.' },
+      { text: 'Ajoute 1 pincée de sel et 1 pincée de poivre. Mélange.' },
+      { text: 'Pose une poêle antiadhésive sur feu moyen. Ajoute une petite noix de beurre (~1 cuillère à café).' },
+      { text: 'Attends que le beurre soit fondu et commence à mousser légèrement. Ne le laisse pas brunir.' },
+      { text: 'Verse les œufs battus dans la poêle. Laisse cuire 1 minute sans toucher. Tu verras les bords commencer à se solidifier.' },
+      { text: 'Avec une spatule, ramène doucement les bords cuits vers le centre. Incline la poêle pour que l\'œuf encore liquide coule vers les bords. Répète 2-3 fois.' },
+      { text: 'Saupoudre le fromage râpé sur la moitié de l\'omelette (la moitié gauche ou la moitié droite).' },
+      { text: 'Quand le dessus n\'est presque plus liquide (légèrement brillant), replie l\'omelette en deux avec la spatule : la moitié sans fromage par-dessus la moitié avec fromage.' },
+      { text: 'Glisse l\'omelette dans l\'assiette.' },
+      { text: 'Mets 2 tranches de pain de mie dans le toaster. Lance le toaster. Sers les toasts avec l\'omelette.' },
+    ],
+  },
+]
+
+export function getMealById(id: string): Meal {
+  const found = meals.find(m => m.id === id)
+  if (!found) throw new Error(`Meal not found: ${id}`)
+  return found
+}
